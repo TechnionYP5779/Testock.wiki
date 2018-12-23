@@ -8,6 +8,7 @@ Use the following link to download JetBrain's Webstorm. This software is designe
 1. Open an empty folder on your machine. The code of the project will be later cloned there.
 2. Open Webstorm -> Choose `Check out from Version Control`
 3. Enter the following url `https://github.com/TechnionYP5779/Testock.git` and choose the location you setup in stage 1
+4. Checkout to development branch using the following command: `git checkout development`
 
 ## Install Angular modules
 Using the WebStorm terminal (at the bottom of the screen), install all the necessary angular modules for the project. 
